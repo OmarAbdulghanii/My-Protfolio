@@ -1,0 +1,547 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+    background-color: rgb(231, 232, 232);
+    z-index: 2;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    padding: 8px 200px;
+
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+
+}
+
+.logo img {
+    width: 38px;
+
+}
+
+.logo h2 {
+    margin-left: 15px;
+    font-size: 32px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: rgb(47 148 210);
+}
+
+.navigation ul {
+    list-style: none;
+    display: flex;
+    width: 60%;
+    gap: 50px;
+
+}
+
+.navigation ul li a {
+    text-decoration: none;
+    color: rgb(47 148 210);
+}
+
+.navigation ul li {
+    font-size: 18px;
+    font-weight: 700;
+
+}
+
+.navigation ul li a:hover {
+    color: rgba(18, 43, 67, 0.776);
+}
+
+
+.main {
+    padding: 200px;
+    background-color: rgb(20, 14, 71);
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main>.content {
+    max-width: 50%;
+}
+
+
+.main p {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.main h2 {
+    color: white;
+    font-size: 60px;
+    font-weight: 900;
+    margin: 25px 0;
+}
+
+.main h3 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #0080ffb8;
+    margin-bottom: 25px;
+
+
+}
+
+
+.content>a {
+    font-size: 18px;
+    color: white;
+    background-color: #0080ffb8;
+    padding: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 25px;
+    transition: 1s;
+
+}
+
+
+.content>a:hover {
+    transform: scale(1.05);
+
+}
+
+.main ul {
+    list-style: none;
+    display: flex;
+
+}
+
+
+.main ul li i {
+    color: aliceblue;
+    font-size: 22px;
+    margin-right: 20px;
+    transition: .3s;
+}
+
+.face i:hover {
+    color: rgb(24, 110, 163);
+    transform: scale(1.5);
+}
+
+.insta i:hover {
+    color: rgb(228, 145, 50);
+    transform: scale(1.5);
+
+}
+
+.linked i:hover {
+    color: rgb(54, 41, 111);
+    transform: scale(1.5);
+
+}
+
+.github i:hover {
+    color: rgb(0, 0, 0);
+    transform: scale(1.5);
+
+}
+
+
+
+.image img {
+    max-width: 400px;
+    border-radius: 50px;
+    filter: grayscale(30%);
+    transition: 1s;
+}
+
+.image img:hover {
+    transform: scale(1.1);
+    filter: none;
+}
+
+.title {
+    padding-top: 100px;
+    padding-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    color: #0080ffb8;
+    font-size: 38px;
+    font-weight: 900;
+}
+
+.Cards>.content,
+.Activities .content,
+.Contact .content {
+
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+
+}
+
+.card {
+
+    width: 300px;
+    background-color: #fff;
+    box-shadow: 0 10px 25px rgb(137, 137, 137);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 25px;
+    transition: .6s ease;
+}
+
+.card .icon {
+    text-align: center;
+    font-size: 150px;
+    color: #0080ffb8;;
+}
+
+.card h3 {
+    padding: 25px 0;
+    color: #0080ffb8;;
+    text-align: center;
+}
+
+.card p {
+    text-align: center;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+ 
+
+.Activities {
+    background-color: #140e47;
+
+
+}
+
+.Activities .content {
+    padding-bottom: 100px;
+}
+
+.Activities-card {
+    border: 2px solid white;
+    background-color: white;
+    border-radius: 10px;
+    margin: 15px;
+    width: 25%;
+    transition: 1s;
+}
+
+.Activities-photo img {
+    height: 280px;
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+}
+
+.name-service {
+    padding: 20px 0 10px 20px;
+
+}
+
+.Activities-title {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px 10px;
+    text-transform: uppercase;
+}
+
+
+.Activities-title a {
+    color: #0080ffb8;
+    ;
+    text-decoration: none;
+
+}
+
+.Activities-title a:hover {
+    color: rgb(20, 14, 71);
+}
+
+
+.Activities-card:hover {
+    transform: scale(1.1);
+    opacity: .8;
+}
+
+.Contact .card {
+    width: 260px;
+    margin-bottom: 100px;
+}
+
+.Contact .card a {
+    text-decoration: none;
+    color: black;
+}
+
+.Contact .card .icon {
+
+    font-size: 70px;
+
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #140e47;;
+    color: white;
+    height: 8vh;
+    padding: 20px 30px;
+}
+
+.footer-title {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.footer-title span {
+    color: #0080ffb8;
+}
+
+footer .links ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+footer .links ul li a i {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+}
+
+@media(max-width:1300px) {
+
+    header {
+        padding: 10px 100px;
+    }
+
+    .main {
+        padding: 100px;
+    }
+}
+
+@media(max-width:1030px) {
+
+    header {
+        padding: 10px 50px;
+    }
+
+    .main {
+        padding: 50px;
+    }
+
+    .image img {
+        width: 350px;
+    }
+
+}
+
+@media(max-width:850px) {
+
+    header {
+        padding: 35px;
+    }
+
+    .main {
+        padding: 35px;
+    }
+
+    .image img {
+        width: 250px;
+    }
+
+    .main h2 {
+        font-size: 40px;
+    }
+
+    .main h3 {
+        font-size: 20px;
+    }
+
+    .main p {
+        font-size: 15px;
+    }
+
+    .Activities-card {
+        width: 75%;
+
+    }
+
+}
+
+
+
+
+
+@media(max-width:600px) {
+
+    header {
+        padding: 8px 18px;
+    }
+
+    .logo img {
+        width: 30px;
+    }
+
+    .logo h2 {
+        font-size: 25px;
+        margin-left: 5px;
+    }
+
+
+    .navigation ul {
+        width: 40%;
+        gap: 10px;
+    }
+
+    .navigation ul li {
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+
+    .image img {
+        width: 180px;
+        position: absolute;
+        top: 80px;
+        left: 24%;
+        border-radius: 20px;
+        border: 2px solid white;
+    }
+
+    .main {
+        padding: 10px;
+    }
+
+
+    .main>.content {
+        max-width: 100%;
+        position: absolute;
+        bottom: 50px;
+    }
+
+
+    .main h2 {
+        font-size: 45px;
+        text-align: center;
+    }
+
+    .main p {
+        font-size: 15px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .main h3 {
+        text-align: center;
+    }
+
+    .content>a {
+        display: block;
+        text-align: center;
+        width: 90%;
+        margin: 0 auto 25px;
+    }
+
+    .main ul {
+        display: block;
+        display: flex;
+        justify-content: center;
+    }
+
+    .Activities .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: center;
+    }
+
+    .Activities-card {
+        width: 75%;
+
+    }
+
+    .Contact .card {
+        margin-bottom: 40px;
+    }
+
+    .Contact .card .icon {
+        font-size: 50px;
+    }
+
+    .footer-title {
+        font-size: 14px;
+
+    }
+
+    footer .links ul {
+        gap: 10px;
+    }
+
+    footer .links ul li a i {
+        font-size: 15px;
+    }
+
+}
+
+@media(max-width:380px) {
+
+        header {
+        padding: 5px 15px;
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .logo img {
+        width: 22px;
+    }
+
+    .logo h2 {
+        font-size: 22px;
+    }
+
+        .image img {
+        width: 150px;
+        left:28%
+    
+    }
+
+        footer{
+            display: flex;
+            align-items: center;
+            padding: 0 10px;
+        }
+
+        .footer-title {
+        font-size: 12px;
+
+    }
+
+    footer .links ul {
+        gap: 5px;
+    }
+
+    footer .links ul li a i {
+        font-size: 12px;
+    }
+
+
+
+}
